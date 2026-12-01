@@ -1,3 +1,5 @@
+Changes in Version 0.1.5
+  o Provide sampling distributions of parameters in both groups instead of differences in the output. This allows for more flexible construction of customized test-statistic, such as connectivity (sum of absolute values of edges).
 Changes in Version 0.1.4
   o Fixed bug in paired version of the test (the two permuted datasets were the same and all sampling distributions of differences therefore equal to zero)
   o Added function to compare N=1 (non-multilevel) VAR models for independent samples
